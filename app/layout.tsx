@@ -7,7 +7,13 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 export default function RootLayout({children}: {children: React.ReactNode}) {
   return (
     <html lang="en" className={`${anton.variable} ${inter.variable}`}>
-      <body>{children}</body>
-    </html>
+  <head>
+    <meta
+      name="google-site-verification"
+      content="TR5RVeO36Hzo96o4fsBzGKvFSODk_xEqCNEC2vEBl8Y"
+    />
+  </head>
+  <body>{children}</body>
+</html>
   );
 }
