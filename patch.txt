@@ -1,0 +1,22 @@
+                 <div className="flex flex-col flex-1 min-w-0">
+                   <a 
+                     href={`https://youtube.com/watch?v=${currentVideoId}`}
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     className="text-white font-bold text-sm md:text-xl truncate hover:underline cursor-pointer"
+                   >
+                     {currentVideoTitle}
+                   </a>
+                   <p className="text-white/60 text-[10px] md:text-sm truncate mb-2">Yo Yo Honey Singh<br className="hidden md:block"/>2012</p>
+                   {/* Playlist & Subscribe buttons */}
+                   <div className="flex items-center gap-3">
+                     <button className="flex items-center gap-1.5 px-3 py-1 bg-white/10 hover:bg-white/20 rounded-full text-[10px] md:text-xs text-white transition-colors border border-white/10">
+                       <ListPlus size={14} />
+                       <span>Save</span>
+                     </button>
+                     <button className="flex items-center gap-1.5 px-3 py-1 bg-[#FF0000]/90 hover:bg-[#FF0000] rounded-full text-[10px] md:text-xs text-white transition-colors font-bold tracking-wide shadow-[0_0_10px_rgba(255,0,0,0.3)]">
+                       <Bell size={14} fill="currentColor" />
+                       <span>Subscribe</span>
+                     </button>
+                   </div>
+                 </div>

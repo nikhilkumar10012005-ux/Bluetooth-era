@@ -1,0 +1,7 @@
+--- app/page.tsx
++++ app/page.tsx
+@@ -5,3 +5,3 @@
+ import { 
+-  Play, Pause, SkipForward, SkipBack, Volume2, ListMusic, 
++  Play, Pause, SkipForward, SkipBack, Volume2, ListMusic, ListPlus, Bell,
+   Smartphone, Bluetooth, Cable, Usb, Headphones, MessageCircle,

@@ -1,0 +1,12 @@
+                   <p className="text-white/60 text-[10px] md:text-sm truncate">Yo Yo Honey Singh<br className="hidden md:block"/>2012</p>
+                   {/* Playlist & Subscribe buttons */}
+                   <div className="flex items-center gap-3 mt-2">
+                     <button onClick={() => setShowPlaylistMenu(!showPlaylistMenu)} className="flex items-center gap-1.5 px-3 py-1 bg-white/10 hover:bg-white/20 rounded-full text-[10px] md:text-xs text-white transition-colors border border-white/10">
+                       <ListPlus size={14} />
+                       <span>{showPlaylistMenu ? 'Hide Playlist' : 'Show Playlist'}</span>
+                     </button>
+                     <button className="flex items-center gap-1.5 px-3 py-1 bg-[#FF0000]/90 hover:bg-[#FF0000] rounded-full text-[10px] md:text-xs text-white transition-colors font-bold tracking-wide shadow-[0_0_10px_rgba(255,0,0,0.3)]">
+                       <Bell size={14} fill="currentColor" />
+                       <span>Subscribe</span>
+                     </button>
+                   </div>

@@ -1,0 +1,6 @@
+--- app/page.tsx
++++ app/page.tsx
+@@ -40,2 +40,3 @@
+   const [currentVideoId, setCurrentVideoId] = useState("");
++  const [showPlaylistMenu, setShowPlaylistMenu] = useState(false);
+   const [playlistTracks, setPlaylistTracks] = useState<string[]>([]);

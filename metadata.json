@@ -1,0 +1,6 @@
+{
+  "name": "Bluetooth Era",
+  "description": "An immersive digital time machine exploring the early 2010s Indian youth era.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
